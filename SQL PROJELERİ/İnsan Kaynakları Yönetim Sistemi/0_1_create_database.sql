@@ -1,0 +1,3 @@
+-- Veritabanı oluşturma
+CREATE DATABASE IF NOT EXISTS HRMS;
+USE HRMS;
